@@ -1,0 +1,3 @@
+# SWI Full Specification
+
+... todo ...
